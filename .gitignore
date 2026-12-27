@@ -1,0 +1,29 @@
+# Large processed intermediate files
+data/processed/*.fpkm_tracking.gz
+data/processed/project_checkpoint.pkl
+
+# Windows download metadata
+*:Zone.Identifier# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Raw GEO data
+data/raw/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Zone.Identifier
+
+# Temporary files
+*.tmp
+*.log
+
+# Older working and backup notebooks
+/01_cancer_transcriptomics-Copy1.ipynb
+/01_cancer_transcriptomicsbackup.ipynb

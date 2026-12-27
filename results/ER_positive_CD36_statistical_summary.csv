@@ -1,0 +1,12 @@
+metric,value
+mean_paired_difference,-3.2171155091472876
+median_paired_difference,-3.495506757639447
+standard_deviation,1.9087349072554767
+tumour_lower_pairs,18.0
+tumour_higher_pairs,2.0
+equal_pairs,0.0
+wilcoxon_p_value,9.5367431640625e-06
+wilcoxon_adjusted_p_value,0.0002561580124337786
+sign_test_p_value,0.0004024505615234375
+bootstrap_95CI_lower,-4.287518378908436
+bootstrap_95CI_upper,-2.2798939376338914

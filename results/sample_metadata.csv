@@ -1,0 +1,169 @@
+sample_id,sample_title,source_name,characteristics
+GSM1401648,ZR-75-1,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401649,BT-474,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401650,MDA-MB-468,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401651,HCC-38,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401652,SUM-159,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401653,MCF-7,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401654,T-47-D,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401655,HCC-1599,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401656,MDA-MB-436,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401657,BT-549,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401658,MDA-MB-231,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401659,SK-BR-3,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401660,HCC-70,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401661,HCC-1143,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401662,MDA-MB-134,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401663,DY36T2,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401664,MDA-MB-361,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401665,HCC-1954,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401666,ZR-75-30,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401667,MDA-MB-453,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401668,HCC-1937,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401669,SUM-149,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401670,2-LMP,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401671,MDA-MB-157,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401672,HCC-1187,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401673,BT-20,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401674,HCC-1569,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401675,SUM-102,Breast Cancer Cell Line,tissue: Breast Cancer Cell Line
+GSM1401676,00-11-A037b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401677,01-01-A061a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401678,01-02-A056a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401679,01-02-A325a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401680,01-03-A207a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401681,01-03-A373a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401682,01-05-A181a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401683,01-05-A359a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401684,01-07-A281b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401685,02-01-A013a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401686,02-04-A362a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401687,02-05-A203b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401688,02-06-A431a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401689,03-01-A341c,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401690,03-02-A013a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401691,03-03-A069a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401692,03-03-A117b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401693,04-07-A414a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401694,04-07-A432a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401695,04-08-A204c,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401696,04-09-A066b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401697,05-01-A256a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401698,05-07-A186a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401699,05-09-A159a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401700,05-11-A240b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401701,07-10-A110a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401702,07-11-A250a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401703,07-12-A271b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401704,08-01-A301a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401705,08-02-A355a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401706,08-08-A142a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401707,08-09-A192a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401708,09-01-A214e,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401709,09-03-A118a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401710,09-05-A135a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401711,09-05-A149a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401712,09-09-A106a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401713,09-10-A057a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401714,09-11-A112a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401715,10-01-A051a,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401716,02-01-A055b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401717,06-01-A009b,ER+ Breast Cancer Primary Tumor,tissue: ER+ Breast Cancer Primary Tumor
+GSM1401718,03-09-A268c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401719,05-04-A096a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401720,06-06-A277a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401721,03-10-A451c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401722,02-06-A195a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401723,03-11-A307c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401724,04-07-A416b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401725,05-12-A078b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401726,01-09-A215b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401727,09-03-A053A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401728,09-06-A120A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401729,10-09-A101A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401730,10-07-A138,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401731,09-12-A158B,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401732,10-10-A177A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401733,01-04-A048C,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401734,03-02-A158a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401735,04-06-A164a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401736,09-06-A089A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401737,08-10-A297d,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401738,05-05-A201a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401739,03-12-A386a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401740,10-06-A120c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401741,09-06-A139A,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401742,05-09-A223a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401743,02-03-A078a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401744,04-08-A183c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401745,03-06-A283b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401746,01-08-A054a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401747,02-06-A263c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401748,03-12-A222a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401749,04-01-A168c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401750,04-08-A020B,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401751,03-07-A523B,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401752,04-08-A101c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401753,03-09-A087c,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401754,03-12-A154a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401755,04-07-A389b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401756,02-10-A335a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401757,04-08-A019a,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401758,06-04-A286b,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401759,10-11-A138B,Triple Negative Breast Cancer Primary Tumor,tissue: Triple Negative Breast Cancer Primary Tumor
+GSM1401760,00-11-A038a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401761,01-01-A062a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401762,01-02-A057b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401763,01-02-A326a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401764,01-03-A208a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401765,01-05-A183a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401766,01-05-A360a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401767,01-07-A283b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401768,02-01-A056b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401769,02-05-A204a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401770,02-06-A429a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401771,03-01-A342a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401772,03-02-A014a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401773,03-03-A070a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401774,03-03-A118a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401775,04-07-A434a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401776,04-08-A206a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401777,04-09-A067a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401778,05-01-A258a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401779,05-07-A187a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401780,05-09-A160a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401781,06-01-A010b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401782,07-12-A271a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401783,08-02-A356a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401784,09-03-A119a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401785,09-10-A058a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401786,09-11-A113b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401787,10-01-A052a,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401788,04-07-A415c,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401789,09-09-A107b,Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to ER+ Primary Tumor
+GSM1401790,09-12-A183c,Reduction Mammoplasty - No known cancer,tissue: Reduction Mammoplasty - No known cancer
+GSM1401791,10-04-A001b,Reduction Mammoplasty - No known cancer,tissue: Reduction Mammoplasty - No known cancer
+GSM1401792,11-01-A098b,Reduction Mammoplasty - No known cancer,tissue: Reduction Mammoplasty - No known cancer
+GSM1401793,11-08-A057b,Reduction Mammoplasty - No known cancer,tissue: Reduction Mammoplasty - No known cancer
+GSM1401794,11-08-A076b,Reduction Mammoplasty - No known cancer,tissue: Reduction Mammoplasty - No known cancer
+GSM1401795,03-06-A284a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401796,02-03-A079c,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401797,03-12-A223a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401798,03-12-A387a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401799,04-01-A170a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401800,04-08-A102c,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401801,09-06-A090a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401802,10-11-A139a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401803,03-09-A269c,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401804,03-10-A452a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401805,06-02-121a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401806,03-12-A155a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401807,04-06-A165a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401808,02-06-A265a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401809,04-08-A021a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401810,02-10-A336b,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401811,03-09-A088a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401812,02-04-A023a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401813,01-12-A229c,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401814,10-09-A104a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor
+GSM1401815,01-09-A216a,Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor,tissue: Uninvolved Breast Tissue Adjacent to TNBC Primary Tumor

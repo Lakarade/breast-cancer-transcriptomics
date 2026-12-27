@@ -1,0 +1,2 @@
+gene,mean_paired_difference,wilcoxon_adjusted_pvalue,sign_test_adjusted_pvalue,decreased_pairs,increased_pairs
+CD36,-3.2171155091472867,0.0002561580124337786,0.004965928429003487,18,2
